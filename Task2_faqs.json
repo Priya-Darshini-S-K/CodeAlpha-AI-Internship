@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What are your working hours?",
+    "answer": "Our working hours are 9 AM to 6 PM, Monday to Friday."
+  },
+  {
+    "question": "How can I contact support?",
+    "answer": "You can contact our support team through email."
+  },
+  {
+    "question": "What services do you provide?",
+    "answer": "We provide web development, software development, and AI solutions."
+  },
+  {
+    "question": "How can I reset my password?",
+    "answer": "You can reset your password by clicking the Forgot Password option on the login page."
+  },
+  {
+    "question": "How can I create an account?",
+    "answer": "Click the Sign Up button and enter your required details to create an account."
+  },
+  {
+    "question": "Do you provide technical support?",
+    "answer": "Yes, our support team provides technical assistance during working hours."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept major online payment methods including cards and digital payments."
+  },
+  {
+    "question": "How can I contact customer service?",
+    "answer": "You can contact customer service through email or phone during working hours."
+  }
+]
